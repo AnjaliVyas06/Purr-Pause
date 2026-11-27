@@ -1,0 +1,7 @@
+Purr & Pause original media assets
+
+images/purr-pasue-lofi-room.jpg
+User-provided hero image.
+
+audio/windowlight-study-loop.wav
+Original procedural lo-fi instrumental created specifically for Purr & Pause. No third-party sample or recording is used.
